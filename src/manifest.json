@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "rename-classroom",
+  "version": "1.0.0",
+  "description": "Google classroomの授業名を変更可能にする.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://classroom.google.com/*"],
+      "js": ["content-script.js"]
+    }
+  ]
+}
